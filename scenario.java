@@ -21,7 +21,6 @@ public class scenario
         for (int i = 0; i < categories.length; i++) {
             System.out.println("Category: " + categories[i]);
 
-            // Loop through titles in the category
             for (int j = 0; j < titles[i].length; j++) {
                 if (titles[i][j] != null) {
                     System.out.println("Title: " + titles[i][j] + ", Price: " + String.format("%.2f", prices[i][j]));
